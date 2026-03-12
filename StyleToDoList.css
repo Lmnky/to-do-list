@@ -1,0 +1,141 @@
+/* RESET E BASE */
+* {
+  box-sizing: border-box;
+}
+
+html, body { 
+  height: 100%;
+  margin: 0;
+  cursor: none; /* Mantengo la tua idea del cursore personalizzato */
+}
+
+body {
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('AutenticationWP.jpg'); 
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover; 
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.cursor-dot {
+  width: 15px;
+  height: 15px;
+  background: #d4a373; 
+  box-shadow: 0 0 10px rgba(212, 163, 115, 0.8);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease-out;
+}
+
+
+.pagina {
+  width: 90%;
+  max-width: 500px; 
+  background-color: rgba(255, 250, 240, 0.95); 
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  margin: 20px auto;
+}
+
+h1 {
+  color: #333;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+
+#CheckboxField {
+  width: 100%;
+  border: 2px solid #e9edc9;
+  background-color: #fefae0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  min-height: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+label {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  color: #444;
+  cursor: none;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #ccd5ae;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+  background: white;
+}
+
+input[type="text"]:focus {
+  border-color: #d4a373;
+}
+
+.box {
+  text-align: center;
+}
+
+.buttonAlign {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: none;
+  transition: all 0.3s ease;
+}
+
+#addButton {
+  background-color: #606c38; 
+  color: white;
+}
+
+#addButton:hover {
+  background-color: #283618;
+  transform: translateY(-2px);
+}
+
+#deleteButton {
+  background-color: #bc6c25; 
+  color: white;
+}
+
+#deleteButton:hover {
+  background-color: #8b4513;
+  transform: translateY(-2px);
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-right: 12px;
+  accent-color: #606c38;
+}
